@@ -1,0 +1,23 @@
+{
+  "classes": [
+    "daisy",
+    "dandelion",
+    "roses",
+    "sunflowers",
+    "tulips"
+  ],
+  "usable": 3667,
+  "skipped": 3,
+  "train": 2933,
+  "test": 734,
+  "baseline_accuracy": 0.2452316076294278,
+  "accuracy": 0.4305177111716621,
+  "macro_f1": 0.42481041947827913,
+  "class_counts": {
+    "daisy": 633,
+    "dandelion": 898,
+    "roses": 641,
+    "sunflowers": 697,
+    "tulips": 798
+  }
+}
